@@ -2,7 +2,7 @@
 
 > Synthetic lab data. No real failed sign-ins, administrator changes, or suspicious commands were generated on this computer.
 
-Generated: 2026-08-09 15:20:05 -04:00
+Generated: 2026-08-09 15:41:04 -04:00
 
 | Detection | Severity | Time (UTC) | Account | Source | Reason |
 | --- | --- | --- | --- | --- | --- |
