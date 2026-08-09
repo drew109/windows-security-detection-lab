@@ -1,0 +1,72 @@
+[
+  {
+    "TimeCreated": "2026-08-09T10:00:00Z",
+    "EventId": 4625,
+    "Account": "lab-analyst",
+    "SourceIp": "203.0.113.25",
+    "Group": null,
+    "Member": null,
+    "CommandLine": null,
+    "IsSynthetic": true
+  },
+  {
+    "TimeCreated": "2026-08-09T10:02:00Z",
+    "EventId": 4625,
+    "Account": "lab-analyst",
+    "SourceIp": "203.0.113.25",
+    "Group": null,
+    "Member": null,
+    "CommandLine": null,
+    "IsSynthetic": true
+  },
+  {
+    "TimeCreated": "2026-08-09T10:04:00Z",
+    "EventId": 4625,
+    "Account": "lab-analyst",
+    "SourceIp": "203.0.113.25",
+    "Group": null,
+    "Member": null,
+    "CommandLine": null,
+    "IsSynthetic": true
+  },
+  {
+    "TimeCreated": "2026-08-09T10:06:00Z",
+    "EventId": 4625,
+    "Account": "lab-analyst",
+    "SourceIp": "203.0.113.25",
+    "Group": null,
+    "Member": null,
+    "CommandLine": null,
+    "IsSynthetic": true
+  },
+  {
+    "TimeCreated": "2026-08-09T10:08:00Z",
+    "EventId": 4625,
+    "Account": "lab-analyst",
+    "SourceIp": "203.0.113.25",
+    "Group": null,
+    "Member": null,
+    "CommandLine": null,
+    "IsSynthetic": true
+  },
+  {
+    "TimeCreated": "2026-08-09T10:12:00Z",
+    "EventId": 4625,
+    "Account": "another-user",
+    "SourceIp": "198.51.100.12",
+    "Group": null,
+    "Member": null,
+    "CommandLine": null,
+    "IsSynthetic": true
+  },
+  {
+    "TimeCreated": "2026-08-09T10:20:00Z",
+    "EventId": 4732,
+    "Account": "system-admin",
+    "SourceIp": null,
+    "Group": "Administrators",
+    "Member": "lab-support",
+    "CommandLine": null,
+    "IsSynthetic": true
+  }
+]

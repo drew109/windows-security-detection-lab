@@ -1,0 +1,32 @@
+[
+  {
+    "TimeCreated": "2026-08-09T10:30:00Z",
+    "EventId": 4104,
+    "Account": "lab-user",
+    "SourceIp": null,
+    "Group": null,
+    "Member": null,
+    "CommandLine": "Get-Date",
+    "IsSynthetic": true
+  },
+  {
+    "TimeCreated": "2026-08-09T10:31:00Z",
+    "EventId": 4104,
+    "Account": "lab-user",
+    "SourceIp": null,
+    "Group": null,
+    "Member": null,
+    "CommandLine": "powershell.exe -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIABsAGEAYgAtAHQAZQBzAHQA",
+    "IsSynthetic": true
+  },
+  {
+    "TimeCreated": "2026-08-09T10:32:00Z",
+    "EventId": 4104,
+    "Account": "lab-user",
+    "SourceIp": null,
+    "Group": null,
+    "Member": null,
+    "CommandLine": "Invoke-Expression 'Write-Output lab-test'",
+    "IsSynthetic": true
+  }
+]

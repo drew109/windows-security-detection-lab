@@ -1,0 +1,7 @@
+# Never publish local Windows logs or private screenshots.
+data/private/
+evidence/private/
+
+# Local editor and PowerShell history files.
+.vscode/
+*.ps1xml
