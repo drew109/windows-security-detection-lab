@@ -16,11 +16,11 @@ No real failed-login bursts, account-privilege changes, or suspicious commands w
 
 ## Detections
 
-| Detection | Event ID | Logic | Severity | Analyst Question |
-| --- | --- | --- | --- | --- |
-| DET-01: Failed-login burst | `4625` | Five or more failures for the same account and source within 10 minutes | Medium | Is this password guessing or an expected user issue? |
-| DET-02: Suspicious PowerShell | `4104` | Script-block text contains a defined suspicious pattern | High | What ran, who launched it, and what happened next? |
-| DET-03: New local administrator | `4732` | Account added to the local Administrators group | High | Was this change approved and necessary? |
+| Detection | Event ID | MITRE ATT&CK mapping | Logic | Severity | Analyst Question |
+| --- | --- | --- | --- | --- | --- |
+| DET-01: Failed-login burst | `4625` | T1110.001 - Password Guessing | Five or more failures for the same account and source within 10 minutes | Medium | Is this password guessing or an expected user issue? |
+| DET-02: Suspicious PowerShell | `4104` | T1059.001 - PowerShell | Script-block text contains a defined suspicious pattern | High | What ran, who launched it, and what happened next? |
+| DET-03: New local administrator | `4732` | T1098.007 - Additional Local or Domain Groups | Account added to the local Administrators group | High | Was this change approved and necessary? |
 
 ## Run the Lab
 
