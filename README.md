@@ -74,6 +74,10 @@ Read the analyst report: [report/alert-report.md](report/alert-report.md). View 
 
 ## Evidence
 
+All checks pass against safe synthetic data, and the runner produces four triage-ready alerts.
+
+![PowerShell test run showing detection checks, synthetic-data disclosure, and generated alerts](evidence/detection-lab-results.png)
+
 See [evidence/README.md](evidence/README.md) for the safe screenshot checklist. Public evidence must never include raw local event details, account names, machine names, tokens, or credentials.
 
 ## Project Structure
